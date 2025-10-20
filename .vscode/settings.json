@@ -1,0 +1,22 @@
+{
+  // Format on save
+  "editor.formatOnSave": true,
+
+  // Use clang-format for C++
+  "C_Cpp.clang_format_path": "C:\\Program Files\\LLVM\\bin\\clang-format.exe",
+
+  // Run CMake Tools with MSVC or LLVM
+  "cmake.generator": "Ninja",
+  "cmake.cmakePath": "C:\\Program Files\\CMake\\bin\\cmake.exe",
+
+  // Optional: specify default build kit (if not auto-detected)
+  "cmake.preferredGenerators": ["Visual Studio 17 2022", "Ninja"],
+
+  // Run static analysis with cppcheck
+  "C_Cpp.codeAnalysis.clangTidy.enabled": true,
+  "C_Cpp.codeAnalysis.cppcheck.enabled": true,
+  "C_Cpp.codeAnalysis.cppcheck.path": "C:\\ProgramData\\chocolatey\\lib\\cppcheck\\tools\\cppcheck.exe",
+
+  // IntelliSense and compiler path
+  "C_Cpp.default.compilerPath": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\<your-version>\\bin\\Hostx64\\x64\\cl.exe"
+}

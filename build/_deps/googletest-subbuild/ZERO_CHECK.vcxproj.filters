@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\CPP-Traffic lights\build\_deps\googletest-subbuild\CMakeFiles\9a5c1690b1b799907566609cd8fea873\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{B3E01114-702D-3D73-8F56-C1E01565DC21}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

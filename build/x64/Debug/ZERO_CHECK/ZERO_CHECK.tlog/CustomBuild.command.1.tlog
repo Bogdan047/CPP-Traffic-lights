@@ -1,0 +1,10 @@
+^E:\CPP-TRAFFIC LIGHTS\BUILD\CMAKEFILES\AF713459CE0E56F027CBFA02AC9DB984\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SE:/CPP-Traffic lights" "-BE:/CPP-Traffic lights/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "E:/CPP-Traffic lights/build/TrafficLightSystem.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,5 @@
+if(EXISTS "E:/CPP-Traffic lights/build/tests[1]_tests.cmake")
+  include("E:/CPP-Traffic lights/build/tests[1]_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT tests_NOT_BUILT)
+endif()

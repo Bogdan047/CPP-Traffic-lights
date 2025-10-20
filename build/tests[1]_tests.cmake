@@ -1,0 +1,5 @@
+add_test([=[TrafficLightStateMachine.StartsInRed]=]  [==[E:/CPP-Traffic lights/build/Debug/tests.exe]==] [==[--gtest_filter=TrafficLightStateMachine.StartsInRed]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[TrafficLightStateMachine.StartsInRed]=]  PROPERTIES WORKING_DIRECTORY [==[E:/CPP-Traffic lights/build]==] SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[TrafficLightStateMachine.TransitionsCorrectly]=]  [==[E:/CPP-Traffic lights/build/Debug/tests.exe]==] [==[--gtest_filter=TrafficLightStateMachine.TransitionsCorrectly]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[TrafficLightStateMachine.TransitionsCorrectly]=]  PROPERTIES WORKING_DIRECTORY [==[E:/CPP-Traffic lights/build]==] SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  tests_TESTS TrafficLightStateMachine.StartsInRed TrafficLightStateMachine.TransitionsCorrectly)

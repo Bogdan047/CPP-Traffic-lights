@@ -1,0 +1,10 @@
+^E:\CPP-TRAFFIC LIGHTS\BUILD\_DEPS\GOOGLETEST-SRC\GOOGLETEST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SE:/CPP-Traffic lights" "-BE:/CPP-Traffic lights/build" --check-stamp-file "E:/CPP-Traffic lights/build/_deps/googletest-build/googletest/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

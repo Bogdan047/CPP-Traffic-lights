@@ -1,0 +1,17 @@
+src\main.cpp:1:0: information: Include file: <iostream> not found. Please note: Cppcheck does not need standard library headers to get proper results. [missingIncludeSystem]
+#include <iostream>
+^
+src\main.cpp:2:0: information: Include file: "state_machine.h" not found. [missingInclude]
+#include "state_machine.h"
+^
+src\state_machine.cpp:1:0: information: Include file: "state_machine.h" not found. [missingInclude]
+#include "state_machine.h"
+^
+tests\test_state_machine.cpp:1:0: information: Include file: <gtest/gtest.h> not found. Please note: Cppcheck does not need standard library headers to get proper results. [missingIncludeSystem]
+#include <gtest/gtest.h>
+^
+tests\test_state_machine.cpp:2:0: information: Include file: "state_machine.h" not found. [missingInclude]
+#include "state_machine.h"
+^
+nofile:0:0: information: Active checkers: 179/836 (use --checkers-report=<filename> to see details) [checkersReport]
+

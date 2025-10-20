@@ -1,0 +1,3 @@
+TrafficLightStateMachine.StartsInRed 1 0.0092954
+TrafficLightStateMachine.TransitionsCorrectly 1 0.0091827
+---

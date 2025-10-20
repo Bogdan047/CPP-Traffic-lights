@@ -1,0 +1,3 @@
+E:/CPP-Traffic lights/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+E:/CPP-Traffic lights/build/_deps/googletest-subbuild/CMakeFiles/ALL_BUILD.dir
+E:/CPP-Traffic lights/build/_deps/googletest-subbuild/CMakeFiles/ZERO_CHECK.dir
